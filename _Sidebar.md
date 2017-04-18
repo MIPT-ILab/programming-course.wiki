@@ -3,7 +3,7 @@
 [Все страницы этой вики](http://code.google.com/p/mipt-ilab-course/w/list)
 
 ## Инфраструктура
-  * [Mentors](Mentors.md)
+  * [Mentors](Mentors)
   * UsingGitOnWindows
   * [GIT](GIT.md)
     * GitStatus
