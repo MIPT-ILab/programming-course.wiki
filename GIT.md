@@ -20,7 +20,7 @@ GIT - это система организации совместного дос
 
 Запустите Git Extensions. Если вы сделали все правильно, то увидите такое окно:
 
-![[git_extensions_ok.png]]
+[[git_extensions_ok.png]]
 
 ## Настройка Git Extensions
 
