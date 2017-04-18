@@ -12,4 +12,4 @@ git clone https://grigory.rechistov@code.google.com/p/mipt-ilab-course.wiki
 
 # The result
 
-![http://wiki.mipt-ilab-course.googlecode.com/git/descent.png](http://wiki.mipt-ilab-course.googlecode.com/git/descent.png)
+[[descent.png]]

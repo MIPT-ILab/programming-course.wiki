@@ -2,7 +2,7 @@
 
 | **Фото** | **Имя** | **email** |
 |:-------------|:-----------|:----------|
-| ![http://wiki.mipt-ilab-course.googlecode.com/git/ggg-120px-helmet.jpg](http://wiki.mipt-ilab-course.googlecode.com/git/ggg-120px-helmet.jpg) |Григорий Речистов | grigory.rechistov@gmail.com |
+| [[ggg-120px-helmet.jpg]] |Григорий Речистов | grigory.rechistov@gmail.com |
 | ![http://storage.ded32.net.ru/Lib/Images/ILab/IlyaDedinsky.jpg](http://storage.ded32.net.ru/Lib/Images/ILab/IlyaDedinsky.jpg) | Илья Дединский<br>Лектор, методист <table><thead><th> ded32.net.ru@gmail.com, skype: ded32.net.ru </th></thead><tbody>
 <tr><td> <img src='http://storage.ded32.net.ru/Lib/Images/ILab/VitalyKrepak.jpg' /> </td><td> Виталий Крепак </td><td> krepakvitaliy@gmail.com</td></tr>
 <tr><td> <img src='http://storage.ded32.net.ru/Lib/Images/ILab/VanyaPenkin.jpg' /> </td><td> Иван Пенкин </td><td> grek.penkin@gmail.com</td></tr>

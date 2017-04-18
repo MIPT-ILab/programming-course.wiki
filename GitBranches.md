@@ -18,7 +18,7 @@ git branch new_branch
 ```
 git checkout students-develop
 ```
-![http://wiki.mipt-ilab-course.googlecode.com/git/git_checkout.png](http://wiki.mipt-ilab-course.googlecode.com/git/git_checkout.png)
+[[git_checkout.png]]
 
 В скобках будет показано название ветки. Теперь в данной папке будут находиться файлы ветки students-develop.
 
@@ -34,11 +34,11 @@ git branch -d new_branch
 ## Создание новой ветки
 Для создания ветки через Git Extensions используется контекстное меню
 
-![http://wiki.mipt-ilab-course.googlecode.com/git/contex.png](http://wiki.mipt-ilab-course.googlecode.com/git/contex.png)
+[[contex.png]]
 
 Далее выбираем команду _Create branch_. Вводим в поле "Имя ветви" имя ветви и нажимаем кнопку создать ветвь.
 
-![http://wiki.mipt-ilab-course.googlecode.com/git/Create_Branch.png](http://wiki.mipt-ilab-course.googlecode.com/git/Create_Branch.png)
+[[Create_Branch.png]]
 
 Ветвь будет создана.
 
@@ -46,7 +46,7 @@ git branch -d new_branch
 
 Всё в том же контекстном меню выбирается пункт _Checkout branch_. Появляется окно
 
-![http://wiki.mipt-ilab-course.googlecode.com/git/Checkout_Branch.png](http://wiki.mipt-ilab-course.googlecode.com/git/Checkout_Branch.png)
+[[Checkout_Branch.png]]
 
 В выпадающем списке выбираете нужную ветвь и нажимаете забрать. Пункт локальные изменения влияет на разрешение конфликтов файлов с одинаковым именем.
 

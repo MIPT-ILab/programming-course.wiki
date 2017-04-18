@@ -6,11 +6,11 @@
 
   * Щёлкните правой кнопкой мыши по заголовку, выберите пункт "Defaults" или "Значения по умолчанию"
 
-![http://wiki.mipt-ilab-course.googlecode.com/git/cmd-menu.png](http://wiki.mipt-ilab-course.googlecode.com/git/cmd-menu.png)
+[[cmd-menu.png]]
 
   * Поставьте галочки "Выделение мышью", "Быстрая вставка" и "Автозаполнение"
 
-![http://wiki.mipt-ilab-course.googlecode.com/git/cmd-config.png](http://wiki.mipt-ilab-course.googlecode.com/git/cmd-config.png)
+[[cmd-config.png]]
 
   * Закройте консоль. Теперь все вновь создаваемые копии командной строки будут иметь включенный режим выделения мышью.
 

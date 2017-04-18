@@ -12,11 +12,11 @@ TODO: move pictures to the right sode of the page
 
   * Откройте ссылку http://git-scm.com/downloads и скачайте инсталлятор. Имя его должно быть похоже на `git-1.8.4-preview.exe`.
 
-![http://wiki.mipt-ilab-course.googlecode.com/git/git-download.png](http://wiki.mipt-ilab-course.googlecode.com/git/git-download.png)
+[[git-download.png]]
 
   * Установите набор приложений. Используйте настройки по умолчанию, если вы не знаете, что означают вопросы, задаваемые при инсталляции.
 
-![http://wiki.mipt-ilab-course.googlecode.com/git/git-install.png](http://wiki.mipt-ilab-course.googlecode.com/git/git-install.png)
+[[git-install.png]]
 
 # Настройка доступа к репозиторию
 
@@ -24,19 +24,19 @@ TODO: move pictures to the right sode of the page
 
   * Узнайте свой пароль к репозиториям. Google Code использует генерируемые пароли, они доступны с вашей страницы настроек. Он понадобится вам на следующем шаге.
 
-![http://wiki.mipt-ilab-course.googlecode.com/git/git-google-code-pass.png](http://wiki.mipt-ilab-course.googlecode.com/git/git-google-code-pass.png)
+[[git-google-code-pass.png]]
 
 # Получение копии репозитория - клонирование
 
 Краткая инструкция по получению репозитория приведена на вкладке **Source - Checkout**
 
-![http://wiki.mipt-ilab-course.googlecode.com/git/git-checkout-howto.png](http://wiki.mipt-ilab-course.googlecode.com/git/git-checkout-howto.png)
+[[git-checkout-howto.png]]
 
 Однако разберём её подробнее.
 
   * Найдите среди недавно установленных программ новую категорию Git. Откройте командную строку Git Bash. Эта командная строка представляет собой окружение, во многом аналогичное Linux версиям Bash.
 
-![http://wiki.mipt-ilab-course.googlecode.com/git/git-bash.png](http://wiki.mipt-ilab-course.googlecode.com/git/git-bash.png)
+[[git-bash.png]]
 
   * Перейдите в домашнюю директорию, выполнив команду
 ```
@@ -62,7 +62,7 @@ chown 600 _netrc
 
   * Не забудьте подставить свой емейл адрес в качестве логина и свой пароль Google Code в качестве пароля!
 
-![http://wiki.mipt-ilab-course.googlecode.com/git/git-netrc.png](http://wiki.mipt-ilab-course.googlecode.com/git/git-netrc.png)
+[[git-netrc.png]]
 
   * **Примечание для тех, кто работает из офиса Интел**. Выставите правильные настройки для прокси-сервера, иначе вы не сможете передавать файлы по сети с помощтю Git. Для этого выполните команду:
 ```
@@ -77,7 +77,7 @@ git clone https://code.google.com/p/mipt-ilab-course/
 ```
   * Не указывайте своё имя/емейл в командной строке! Это создаст некоторые проблемы с настройками в `.netrc`
 
-![http://wiki.mipt-ilab-course.googlecode.com/git/git-clone.png](http://wiki.mipt-ilab-course.googlecode.com/git/git-clone.png)
+[[git-clone.png]]
 
 # Внесение изменений
 
@@ -89,7 +89,7 @@ git clone https://code.google.com/p/mipt-ilab-course/
 
 Ни в коем случае не надо трогать директорию `.git`, иначе можно сломать вашу копию репозитория.
 
-![http://wiki.mipt-ilab-course.googlecode.com/git/git-folder.png](http://wiki.mipt-ilab-course.googlecode.com/git/git-folder.png)
+[[git-folder.png]]
 
   * Для того, чтобы при будущих коммитах было указано ваше имя и емейл, выполните следующие команды:
 ```
@@ -114,15 +114,15 @@ git commit -a -m 'Change description'
 
 Здесь опция `-a` приказывает занести все локальные изменения в репозиторий, `-m 'строка'` указывает комментарий, описывающий изменения, который будет виден всем участникам после успешного пуша. Всегда давайте в комментарии полезное описание ваших действий!
 
-![http://wiki.mipt-ilab-course.googlecode.com/git/git-commit.png](http://wiki.mipt-ilab-course.googlecode.com/git/git-commit.png)
+[[git-commit.png]]
 
   * Для пуша выполните команду
 
-![http://wiki.mipt-ilab-course.googlecode.com/git/git-push.png](http://wiki.mipt-ilab-course.googlecode.com/git/git-push.png)
+[[git-push.png]]
 
   * Для проверки, что ваши изменения достигли репозитория, проверьте, что новая версия появилась в веб-интерфейсе проекта: http://code.google.com/p/mipt-ilab-course/source/list. В примере ниже мой коммит получил краткий номер 7789a9e77f32:
 
-![http://wiki.mipt-ilab-course.googlecode.com/git/git-webhistory.png](http://wiki.mipt-ilab-course.googlecode.com/git/git-webhistory.png)
+[[git-webhistory.png]]
 
 Заметьте, что вместе с коммитом видно имя автора и описание изменения.
 

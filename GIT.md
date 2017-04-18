@@ -26,11 +26,11 @@ GIT - это система организации совместного дос
 
 Как несложно догадаться, для начала необходимо заполнить единственный красный пункт, а именно свое имя и email. Там же необходимо оставить значение по-умолчанию о том, конец строки необходимо забирать в стиле windows, а отправлять в стиле linux, а также установить кодировку файлов в utf-8. Это необходимо для того, чтобы облегчить жизнь и вам, и менторам.
 
-![http://wiki.mipt-ilab-course.googlecode.com/git/git_extensions_set_utf8.png](http://wiki.mipt-ilab-course.googlecode.com/git/git_extensions_set_utf8.png)
+[[git_extensions_set_utf8.png]]
 
 После этого можно смело нажать ОК и перед вами откроется основное окно Git Extensions. В этом окне необходимо выбрать пункт _клонировать репозиторий_ и перед вами откроется окно настройки репозитория.
 
-![http://wiki.mipt-ilab-course.googlecode.com/git/git_extensions_set_repo.png](http://wiki.mipt-ilab-course.googlecode.com/git/git_extensions_set_repo.png)
+[[git_extensions_set_repo.png]]
 
 В поле _репозиторий_ необходимо вписать 'https://code.google.com/p/mipt-ilab-course/'.
 В поле _назначение_ необходимо вписать адрес папки, в которую будет клонирован ваш репозиторий, т.е. внутри которой будет создан каталог для вашей работы. **Не рекомендуется** указывать там _Рабочий стол_.
@@ -44,17 +44,17 @@ GIT - это система организации совместного дос
 
 Ура! Приступаем к работе! Итак, необходимо перейти в Вашу папку репозитория. Да, пока что ее нету, но скоро появиться персональная папка для каждого студента, в которую и только в которую у него будет доступ. А пока _мы трудимся изо всех сил, чтобы эти папки поскорее появились_, допустим, что эти папки существуют. Для начала необходимо написать хоть какую-то программу и сохранить ее исходный код в собственной папке. После этого прямо в проводнике необходимо щелкнуть правой кнопкой мыши по файлу и в контекстном меню выбрать 'git extensions->add file'.
 
-![http://wiki.mipt-ilab-course.googlecode.com/git/git_extensions_add_file.png](http://wiki.mipt-ilab-course.googlecode.com/git/git_extensions_add_file.png)
+[[git_extensions_add_file.png]]
 
 С помощью аналогичных пунктов контекстного меню можно смотреть текущие изменения файла с момента последней версии, посмотреть историю изменений файла, а также сделать еще много полезных вещей. Но сейчас самое главное - отправка изменений на сервер.
 
 Перед тем как отправлять что-либо на сервер необходимо забрать из репозитория последнюю версию своих файлов. Ведь в то время, пока вы редактировали код, ваш ментор мог его изменить, оставив в нем свои комментарии. Для этого необходимо все в том же контекстном меню выбрать пункт 'git extensions->Pull'. Перед Вами откроется меню параметров pull, где Вам предложат 3 варианта действий в случае конфликтующих изменений. Попробуйте разобраться, чем же они отличаются друг-от-друга и выбрать наиболее подходящий.
 
-![http://wiki.mipt-ilab-course.googlecode.com/git/git_extensions_pull_menu.png](http://wiki.mipt-ilab-course.googlecode.com/git/git_extensions_pull_menu.png)
+[[git_extensions_pull_menu.png]]
 
 Перед отправкой своих файлов/изменений на сервер, необходимо сначала внести эти файлы/изменения в локальный репозиторий у себя на компьютере. Для этого все в том же контекстном меню выбираем 'GitEx commit'. Перед Вами откроется меню коммита, где можно будет наглядно посмотреть все изменения, которые вы внесли в репозиторий. На скриншоте я добавил новый файл main.cpp, а также одну строчку в файл test.cpp. Каждый коммит должен сопровождаться комментарием, сообщающий о том, что же было сделано с момента предыдущего коммита. Его необходимо вписать в правом нижнем углу окна.
 
-![http://wiki.mipt-ilab-course.googlecode.com/git/git_extensions_commit.png](http://wiki.mipt-ilab-course.googlecode.com/git/git_extensions_commit.png).
+[[git_extensions_commit.png]].
 
 После этого можно нажать кнопку 'Commit'. После нескольких подобных коммитов приходит пора отправить свои изменения на сервер,  поделившись ими с ментором. Для этого все в том же контекстном меню выберете пункт 'GitExt->Push'. Если до этого у Вас еще не спрашивали логин и пароль, то теперь-то его точно спросят.
 Ура! Ваша программа попала на сервер и теперь ментор сможет ее проверить.
@@ -126,4 +126,4 @@ That's all that you need to start:)
 Of course, you may use local new-feature sub-branches but be careful! It's easy to lost your control.
 You may push your local branches to the main repo without merging for reviewing.
 And [here](http://nvie.com/posts/a-successful-git-branching-model/) you may read more about branching. This web-page is our main branching convention. Picture above is amazing illustration.
-![http://wiki.galaxy-expansion.googlecode.com/git/img/branching.png](http://wiki.galaxy-expansion.googlecode.com/git/img/branching.png)
+[[branching.png]]
