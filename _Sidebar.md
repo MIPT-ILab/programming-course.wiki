@@ -5,21 +5,21 @@
 ## Инфраструктура
   * [Mentors](Mentors)
   * UsingGitOnWindows
-  * [GIT](GIT.md)
+  * [GIT](GIT)
     * GitStatus
     * GitBranches
   * WorkingWithIssues
-  * [HOWTO\_create\_new\_test](HOWTO_create_new_test.md)
+  * [HOWTO\_create\_new\_test](HOWTO_create_new_test)
 
 ## Программирование
   * CommentStyle
   * CodeReview
   * Testing
   * CodeStyle
-  * [CompilersIDEs](CompilersIDEs.md)
+  * [CompilersIDEs](CompilersIDEs)
   * WindowsCmd
 
 ## Разное
-  * [WikiImages](WikiImages.md)
+  * [WikiImages](WikiImages)
   * LinksAndResources
-  * [FAQ](FAQ.md)
+  * [FAQ](FAQ)
