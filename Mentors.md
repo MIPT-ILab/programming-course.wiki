@@ -3,14 +3,15 @@
 | **Фото** | **Имя** | **email** |
 |:-------------|:-----------|:----------|
 | [[ggg-120px-helmet.jpg]] |Григорий Речистов | grigory.rechistov@gmail.com |
-| ![http://storage.ded32.net.ru/Lib/Images/ILab/IlyaDedinsky.jpg](http://storage.ded32.net.ru/Lib/Images/ILab/IlyaDedinsky.jpg) | Илья Дединский<br>Лектор, методист <table><thead><th> ded32.net.ru@gmail.com, skype: ded32.net.ru </th></thead><tbody>
-<tr><td> <img src='http://storage.ded32.net.ru/Lib/Images/ILab/VitalyKrepak.jpg' /> </td><td> Виталий Крепак </td><td> krepakvitaliy@gmail.com</td></tr>
-<tr><td> <img src='http://storage.ded32.net.ru/Lib/Images/ILab/VanyaPenkin.jpg' /> </td><td> Иван Пенкин </td><td> grek.penkin@gmail.com</td></tr>
-<tr><td>  <img src='https://dl.dropboxusercontent.com/u/14320318/w_29a8a103.jpg' /> </td><td> Ковальков Константин </td><td> kkovalkov92@gmail.com </td></tr>
-<tr><td> <img src='http://storage.ded32.net.ru/Lib/Images/ILab/OlegPonomarev.jpg' /> </td><td> Олег Пономарев </td><td> onponomarev@parallels.mipt.ru </td></tr>
-<tr><td> <img src='http://storage.ded32.net.ru/Lib/Images/ILab/AndrewBelogaev.jpg' /> </td><td> Андрей Белогаев </td><td> rewrite2007@yandex.ru </td></tr>
-<tr><td> <img src='http://storage.ded32.net.ru/Lib/Images/ILab/EugeneGlushkov.jpg' /> </td><td> Евгений Глушков </td><td> eugene.glushkov@gmail.com </td></tr>
-<tr><td> <img src='http://storage.ded32.net.ru/Lib/Images/ILab/IgorSmirnov.jpg' /> </td><td> Игорь Смирнов </td><td>           </td></tr>
-<tr><td> <img src='http://storage.ded32.net.ru/Lib/Images/ILab/VasyaRadchenko.jpg' /> </td><td> Василий Радченко </td><td> rad4enko.v.a@mail.ru </td></tr>
-<tr><td> <img src='http://storage.ded32.net.ru/Lib/Images/ILab/SevaLivinsky.jpg' /> </td><td> Всеволод Ливинский </td><td> vsevolod.livinskij@frtk.ru </td></tr>
-<tr><td>              </td><td> Александр Белов </td><td> abelov94@gmail.com </td></tr>
+| ![http://storage.ded32.net.ru/Lib/Images/ILab/IlyaDedinsky.jpg](http://storage.ded32.net.ru/Lib/Images/ILab/IlyaDedinsky.jpg) | Илья Дединский<br>Лектор, методист | ded32.net.ru@gmail.com<br/> skype: ded32.net.ru |
+| <img src='http://storage.ded32.net.ru/Lib/Images/ILab/VitalyKrepak.jpg' /> | Виталий Крепак | krepakvitaliy@gmail.com |
+| <img src='http://storage.ded32.net.ru/Lib/Images/ILab/VanyaPenkin.jpg' /> | Иван Пенкин | grek.penkin@gmail.com |
+|  <img src='https://dl.dropboxusercontent.com/u/14320318/w_29a8a103.jpg' /> | Ковальков Константин | kkovalkov92@gmail.com  |
+| <img src='http://storage.ded32.net.ru/Lib/Images/ILab/OlegPonomarev.jpg' /> | Олег Пономарев | onponomarev@parallels.mipt.ru  |
+| <img src='http://storage.ded32.net.ru/Lib/Images/ILab/AndrewBelogaev.jpg' /> | Андрей Белогаев | rewrite2007@yandex.ru  |
+| <img src='http://storage.ded32.net.ru/Lib/Images/ILab/EugeneGlushkov.jpg' /> | Евгений Глушков | eugene.glushkov@gmail.com  |
+| <img src='http://storage.ded32.net.ru/Lib/Images/ILab/IgorSmirnov.jpg' /> | Игорь Смирнов |            |
+| <img src='http://storage.ded32.net.ru/Lib/Images/ILab/VasyaRadchenko.jpg' /> | Василий Радченко | rad4enko.v.a@mail.ru  |
+| <img src='http://storage.ded32.net.ru/Lib/Images/ILab/SevaLivinsky.jpg' /> | Всеволод Ливинский | vsevolod.livinskij@frtk.ru  |
+|              | Александр Белов | abelov94@gmail.com  |
+
